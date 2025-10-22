@@ -1,0 +1,66 @@
+.programs {
+  display: flex;
+  gap: 300px;
+  align-items: center;
+  background-color: #f7f7f8;
+}
+.programs-left {
+  flex: 1;
+}
+.programs-left img {
+  width: 100%;
+  display: block;
+}
+.programs-right {
+  flex: 1;
+}
+
+
+.programs-inner {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.programs-right h2 {
+  font-size: 3rem;
+  margin-bottom: auto;
+}
+.programs-right p {
+  font-size: 1.3rem;
+  width: 38vw;
+  max-width: 41vw;
+  line-height: 2rem;
+  color: #777;
+}
+.program-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 18px;
+}
+.program-card {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  padding: 4px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px #0000000a;
+}
+.program-card .accent {
+  width: 10px;
+  height: 76px;
+  background: var(--green);
+  border-radius: 8px;
+  margin-right: 14px;
+  margin-left: -1rem;
+}
+.program-card h4 {
+  margin: 0;
+  font-size: 16px;
+}
+.program-card .level {
+  font-size: 13px;
+  color: #666;
+  margin-top: 8px;
+}
